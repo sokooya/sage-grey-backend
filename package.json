@@ -1,0 +1,25 @@
+{
+  "name": "sage-grey-backend",
+  "version": "0.1.0",
+  "description": "Node.js wallet API for the assessment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand --setupFilesAfterEnv=./tests/setup.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "express": "^4.19.2",
+    "mongoose": "^7.6.1"
+  },
+  "devDependencies": {
+    "jest": "^29.6.2",
+    "mongodb-memory-server": "^8.14.0",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.4"
+  }
+}
